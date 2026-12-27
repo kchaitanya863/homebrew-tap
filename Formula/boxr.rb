@@ -6,23 +6,23 @@ class Boxr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.87/boxr-macos-arm64.tar.gz"
-      sha256 "ac77875bee114f6d6b5e5bc18606ced545d0b5fe318e96eab76b97e8804fb8c0"
+      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.88/boxr-macos-arm64.tar.gz"
+      sha256 "996e028ef81114d184762c89b2976638da682a6c92028e5cbf0aa245263d6d93"
     end
     on_intel do
-      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.87/boxr-macos-x86_64.tar.gz"
-      sha256 "72c2a644beae43714c94663da765e533028cb16433ff370925f95f3673a0289e"
+      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.88/boxr-macos-x86_64.tar.gz"
+      sha256 "bcd75c4a0a2d044139f9af1faec8785305f45731b35b460d78bbcaffc7830325"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.87/boxr-linux-arm64.tar.gz"
-      sha256 "608260aa3fe9392e4159ca07fe73e23a08ca910a9bb792006e8af9e37dab6967"
+      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.88/boxr-linux-arm64.tar.gz"
+      sha256 "e7ebd3211ac2b245329b8fe4dfc7c980009bbad750b886dd4c22207d1c4dac77"
     end
     on_intel do
-      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.87/boxr-linux-x86_64.tar.gz"
-      sha256 "6766b0d6b57b61c6f495eae85b4f6ba78adafeffcc085de752cf2879ab45c1df"
+      url "https://github.com/kchaitanya863/homebrew-tap/releases/download/v0.1.88/boxr-linux-x86_64.tar.gz"
+      sha256 "98c63afd549a06a58b45301549e5491673db1af91f74e00270bebbd4a6e7d33a"
     end
   end
 
